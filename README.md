@@ -1,6 +1,6 @@
 # PyTorch Learning
 
-A collection of Jupyter notebooks for learning and practicing Machine Learning and Deep Learning with Python and PyTorch.
+A personal repository for learning and exploring Machine Learning and Deep Learning using Python and PyTorch.
 
 ## Topics
 
@@ -25,8 +25,10 @@ A collection of Jupyter notebooks for learning and practicing Machine Learning a
 - Torchvision
 - Jupyter Notebook
 
-## Notes
+## Learning Progress
 
-Most of the code is based on tutorials and learning materials for practice and learning purposes.
+All code in this repository is part of my learning process. Most of the notebooks are based on tutorials and learning materials, which I use for practice, experimentation, and a better understanding of the concepts.
 
-**Status:** Learning in progress.
+Everything is still a work in progress, with further learning, exploration, and improvement along the way.
+
+**Status:** Ongoing Learning & Exploration.
